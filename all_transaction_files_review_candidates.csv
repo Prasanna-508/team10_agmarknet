@@ -1,0 +1,20 @@
+source_row_number,TXN_NO,TXN_DATE,TYPE,PARTY_CODE,PARTY_NAME,MOBILE,VILLAGE,VARIETY,GRADE,QTY,UNIT,RATE,AMOUNT,MARKET,PAY_DATE,REMARKS,CHAWL_NO,row_status,status_reason,review_match_fields
+6,GV10046,16-Dec-25,purchase,F1321,Demo,9262226695.0,Satana,Unhal,A,1,Bags,2580.0,64483,Umrane centre,18-Dec-25,,,pending_review,Contains TEST/DEMO text; human confirmation required.,PARTY_NAME
+46,GV10080,11-12-2025,Kharedi,F1312,Demo,9160442694.0,Umrane,RED,A,1,Qtl,26.1,156582,,,,C3,pending_review,Contains TEST/DEMO text; human confirmation required.,PARTY_NAME
+372,GV10268,6-Jan-26,Purchase,F1332,TEST,,Deola,Unhal,Small,1,Bags,1040.0,20890,Umrane centre,21-01-2026,chawl stock,,pending_review,Contains TEST/DEMO text; human confirmation required.,PARTY_NAME
+639,GV10738,25-02-2026,Kharedi,F1360,Demo,9909768045.0,Pimpalgaon Baswant,Kharif Red,A grade,1,Qtl,16.39,16388,Deola centre,27/02/26,rejected 2 bags,C3,pending_review,Contains TEST/DEMO text; human confirmation required.,PARTY_NAME
+644,GV10779,26/02/26,purchase,F1372,test entry,9347334364.0,Umrane,RED,C,1,Bags,9.46,4732,Umrane centre,19-03-2026,rain damage,,pending_review,Contains TEST/DEMO text; human confirmation required.,PARTY_NAME
+682,GV10789,2026-02-19,purchase,,Demo,9596905903.0,Deola,Summer,A grade,1,Bags,1790.0,142981,Umrane centre,3-Mar-26,moisture,C2,pending_review,Contains TEST/DEMO text; human confirmation required.,PARTY_NAME
+945,GV11002,2026-03-30,Purchase,F1163,Demo,9771683986.0,Lasalgaon,Kharif Red,B grade,1,Bags,1140.0,34208,Deola centre,08/04/26,rain damage,,pending_review,Contains TEST/DEMO text; human confirmation required.,PARTY_NAME
+1010,GV10942,08/03/26,PUR,F1369,Demo,9864898549.0,Vinchur,Garva,Small,1,Gonya,7.65,7645,Umrane centre,13/03/26,moisture,c2,pending_review,Contains TEST/DEMO text; human confirmation required.,PARTY_NAME
+1037,GV11123,28-Mar-26,purchase,F1181,test entry,,Malegaon Camp,RED,A,1,Bags,1330.0,13350,Umrane centre,2026-04-02,,,pending_review,Contains TEST/DEMO text; human confirmation required.,PARTY_NAME
+1399,GV11423,27-Apr-26,Purchase,F1106,Demo,9142923635.0,Chandwad,Unhali,B,1,Qtl,1000.0,39963,,29-04-2026,moisture,C1,pending_review,Contains TEST/DEMO text; human confirmation required.,PARTY_NAME
+1476,GV11349,14-Apr-26,purchase,F1196,Demo,9300153246.0,Vadner Bhairav,Red,Medium,1,Qtl,1030.0,82423,Chandwad centre,21-Apr-26,rain damage,C2,pending_review,Contains TEST/DEMO text; human confirmation required.,PARTY_NAME
+2381,GV12237,21-06-2026,Purchase,F1163,TEST,9771683986.0,Lasalgaon,Lal,Golta,1,Qtl,1480.0,118364,Chandwad centre,21-Jun-26,,c2,pending_review,Contains TEST/DEMO text; human confirmation required.,PARTY_NAME
+2580,GV12463,2026-07-18,Kharedi,F1214,Demo,9511209001.0,Deola,Summer,A,1,Qtl,20.12,20116,Umrane centre,02/08/26,moisture,C2,pending_review,Contains TEST/DEMO text; human confirmation required.,PARTY_NAME
+2719,GV12556,19-07-2026,purchase,F1265,Demo,9718689188.0,Umrane,Kharif Red,B grade,1,Qtl,1850.0,73946,Deola centre,,,,pending_review,Contains TEST/DEMO text; human confirmation required.,PARTY_NAME
+2787,GV12709,24-07-2026,purchase,,test entry,9968356233.0,Niphad,Unhali,B grade,1,Kg,1870.0,56147,Chandwad centre,25-Jul-26,chawl stock,C2,pending_review,Contains TEST/DEMO text; human confirmation required.,PARTY_NAME
+2983,GV12930,12/08/26,purchase,F1350,test entry,9946827235.0,Chandwad,Unhali,Gola,1,Gonya,2650.0,159047,Chandwad centre,2026-08-17,moisture,,pending_review,Contains TEST/DEMO text; human confirmation required.,PARTY_NAME
+3042,GV12891,2026-08-10,Purchase,F1166,TEST,9315916782.0,Vinchur,Unhal,B,1,Bags,20.66,10329,Deola centre,10-Aug-26,,c2,pending_review,Contains TEST/DEMO text; human confirmation required.,PARTY_NAME
+3219,GV13248,19-09-2026,Vikri,B04,test entry,,,RED,Chhatan,1,Qtl,1550.0,232673,Pimpalgaon Baswant,4-Oct-26,moisture,,pending_review,Contains TEST/DEMO text; human confirmation required.,PARTY_NAME
+3623,GV13526,28-11-2026,purchase,F1035,test entry,9320132893.0,Lasalgaon,Lal,B grade,1,Qtl,27.48,27478,Chandwad centre,10/12/26,,,pending_review,Contains TEST/DEMO text; human confirmation required.,PARTY_NAME

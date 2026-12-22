@@ -1,0 +1,18 @@
+HARVESTIQ STEP 5 SUMMARY
+========================
+Source rows: 3747
+Output rows: 3747
+Accounted rows: 3747
+Reconciliation: PASS
+
+Status counts:
+loaded: 3728
+loaded_with_correction: 0
+pending_review: 19
+set_aside: 0
+
+Review candidates: 19
+
+Note: TEST/DEMO candidates require human review. They are not automatically deleted or set aside.
+
+Note: loaded means retained at this stage, not fully validated.
