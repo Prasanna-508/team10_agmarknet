@@ -15,8 +15,5 @@ Python, pandas, polars, DuckDB, pandera, requests, BeautifulSoup, Jupyter, pytes
 - Open the notebooks: jupyter lab
 - Run the tests: pytest
 
-# Demo
-Screenshots / demo link: (add here)
-
 # Team
 Team 10
